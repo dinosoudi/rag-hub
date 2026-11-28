@@ -27,7 +27,7 @@ Hace falta Docker y [uv](https://docs.astral.sh/uv/).
 docker compose up -d
 uv sync
 uv run alembic upgrade head
-uv run uvicorn app.main:app --reload
+
 ```
 
 La API queda en `http://127.0.0.1:8000`. La documentación interactiva está en `/docs`.
